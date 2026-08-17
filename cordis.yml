@@ -1,0 +1,15 @@
+- id: demo-runtime
+  name: cordis:group
+  group: true
+  isolate:
+    demoClock: true
+  config:
+    - id: lifecycle-observer
+      name: './src/lifecycle-observer.ts'
+
+    - id: scenario
+      name: './src/scenario.ts'
+      config:
+        greeting: 'Hello from cordis.yml'
+        providerDelayMs: 40
+        outageMs: 40

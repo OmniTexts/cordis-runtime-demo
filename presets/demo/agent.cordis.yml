@@ -1,0 +1,14 @@
+- id: demo-runtime
+  name: cordis:group
+  group: true
+  isolate:
+    demoClock: true
+  config:
+    - id: clock-service
+      name: '../../src/clock-service.ts'
+      config:
+        greeting: 'Hello from agent.cordis.yml'
+        generation: 1
+
+    - id: greeter-plugin
+      name: '../../src/greeter-plugin.ts'

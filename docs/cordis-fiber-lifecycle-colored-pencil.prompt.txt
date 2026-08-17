@@ -1,0 +1,27 @@
+Use case: infographic-diagram
+Asset type: 4:3 landscape educational architecture infographic for a Chinese technical article
+
+Primary request: Create a sophisticated colored-pencil technical infographic explaining the lifecycle and ownership boundary of one Cordis Fiber. There must be NO overall title, NO subtitle, and NO large headline. Begin directly with the process diagram.
+
+Scene/backdrop: Warm off-white drawing paper with subtle natural tooth and visible colored-pencil grain. Precise engineer's notebook aesthetic: hand-drawn but orderly, spacious, technically accurate, and easy to scan.
+
+Composition/framing: Exact 4:3 landscape. One strong vertical lifecycle spine through the center, with a dependency decision branch near the upper middle and optional runtime capabilities branching symmetrically from the ACTIVE Fiber. A compact cleanup ownership zone occupies the lower third. Generous margins; no crossed arrows; no reserved title area.
+
+Diagram structure:
+1. At the top, a dusty-violet source paper labeled exactly "Plugin 定义" points downward through the exact code label "ctx.plugin(plugin, config)" into a larger rounded runtime container labeled exactly "Fiber 运行实例". This must clearly distinguish code definition from an installed runtime instance.
+2. Below the Fiber container, show a yellow dependency gate labeled exactly "检查 inject 依赖". Split into two paths. The left path says "未满足" and leads to a yellow status capsule "PENDING". A return arrow labeled "等待依赖可用" loops back to the dependency gate. The downward path says "已满足" and continues to activation.
+3. Activation passes through the exact label "执行 apply / Service 初始化" and reaches a prominent green status capsule "ACTIVE".
+4. Around ACTIVE, draw four separate blue/green optional capability tags connected to the Fiber ownership container, not as sequential steps. Use these exact labels: "发布 Service（可选）", "注册 Event Listener（可选）", "持有 Effect（可选）", "创建子 Fiber（可选）". Make it visually obvious that these are possible owned capabilities, not requirements and not a strict sequence.
+5. A downward trigger labeled exactly "依赖失效 / dispose" leads to an ochre status capsule "UNLOADING".
+6. Below UNLOADING, draw one graphite ownership-and-cleanup bracket labeled exactly "统一清理" enclosing four sibling cleanup tags. Do not imply a fixed order among them. Use these exact labels: "撤销 Service", "移除 Event Listener", "dispose Effects", "清理子 Fiber".
+7. End with a split destination showing two compact status capsules: "PENDING" for a recoverable missing dependency and "DISPOSED" for final disposal.
+
+Concept cue: Draw a subtle graphite outline around ACTIVE and all four optional capability tags, extending down to the cleanup bracket. This outline represents Fiber as the lifecycle, ownership, and cleanup boundary. Add one small exact annotation inside the outline: "Fiber 持有并管理运行资源".
+
+Style/medium: Sophisticated colored-pencil infographic on paper. Graphite-gray structural outlines; dusty violet for Plugin definition; ochre yellow for dependency waiting and PENDING; leaf green for ACTIVE and managed resources; muted cobalt blue for Service and Event capabilities; restrained red-orange only for unload/dispose triggers. Visible pencil hatching and slight human line variation, but crisp hierarchy. Flat front-facing diagram, not isometric and not 3D.
+
+Text (verbatim): "Plugin 定义", "ctx.plugin(plugin, config)", "Fiber 运行实例", "检查 inject 依赖", "未满足", "PENDING", "等待依赖可用", "已满足", "执行 apply / Service 初始化", "ACTIVE", "发布 Service（可选）", "注册 Event Listener（可选）", "持有 Effect（可选）", "创建子 Fiber（可选）", "依赖失效 / dispose", "UNLOADING", "统一清理", "撤销 Service", "移除 Event Listener", "dispose Effects", "清理子 Fiber", "DISPOSED", "Fiber 持有并管理运行资源".
+
+Constraints: Render all labels verbatim and legibly. PENDING intentionally appears twice. All other labels appear once. Preserve arrow direction and branching semantics. The optional capability tags must not look like mandatory sequential stages. The cleanup tags must be siblings inside one ownership bracket, not a fixed ordered sequence. No overall title, subtitle, logo, branding, watermark, LLM, AgentScope, AgentPresets, tools, skills, WebUI, decorative characters, or unrelated components.
+
+Avoid: glossy digital UI, vector-perfect corporate slide styling, gradients, 3D, isometric perspective, dark background, childish cartoons, decorative blobs, excessive cards, nested cards, tiny footnotes, fake code, extra labels, duplicated labels except PENDING, misspelled identifiers, ambiguous arrows, text overlap, connector crossings.

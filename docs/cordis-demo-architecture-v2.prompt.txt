@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Input images: Image 1 is the existing Cordis Runtime Demo architecture infographic and is the edit target.
+Primary request: Make exactly two corrections to Image 1. First, remove only the vertical teal arrow that runs downward from "Lifecycle Observer" to "Greeter Plugin"; these two nodes must have no direct connector. Keep the existing horizontal arrow from "Lifecycle Observer" to "Fiber states" unchanged. Second, add the exact overall title "Cordis Runtime Demo" centered in the unused whitespace at the very top, between the "main.ts" and "preset-smoke.ts" nodes.
+Style/medium: preserve the existing crisp vector-like technical infographic exactly
+Text (verbatim): "Cordis Runtime Demo"
+Constraints: preserve canvas dimensions, grid background, every existing box, icon, label, border, arrow, position, spacing, color, typography, and all other pixels as closely as possible; change only the specified vertical arrow and add only the specified title; title must be clean bold sans-serif and must not overlap either entry node; no other new text; no watermark
+Avoid: changing existing text, moving nodes, redrawing the diagram, adding connectors, changing colors, changing the red isolation boundary

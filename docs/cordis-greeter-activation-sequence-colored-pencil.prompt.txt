@@ -1,0 +1,31 @@
+Use case: infographic-diagram
+Asset type: 4:3 landscape educational sequence infographic for a Chinese technical article
+
+Primary request: Create a sophisticated colored-pencil swimlane sequence infographic showing how Cordis keeps GreeterPlugin pending until demoClock becomes available, activates the Greeter Fiber, then routes demo/greet so Greeter calls DemoClockService. There must be NO overall title, NO subtitle, and NO large headline. Begin directly with the swimlane diagram.
+
+Scene/backdrop: Warm off-white drawing paper with subtle natural tooth and visible colored-pencil grain. Precise engineer's notebook aesthetic: hand-drawn but orderly, technically accurate, spacious, and easy to scan.
+
+Composition/framing: Exact 4:3 landscape. Four clearly separated vertical swimlanes arranged left to right with these exact headers: "Scenario", "Cordis Context", "Greeter Fiber", "DemoClockService". Time flows from top to bottom. Use slim graphite lifelines, colored message arrows, compact status capsules, and generous horizontal spacing. Divide the sequence into two subtle unframed bands labeled "依赖唤醒" in the upper half and "事件调用" in the lower half. No overall title and no reserved title area.
+
+Sequence, top to bottom:
+1. Scenario sends a purple arrow to Cordis Context labeled exactly "安装 GreeterPlugin".
+2. Cordis Context creates the Greeter runtime with a graphite arrow labeled exactly "创建 Fiber" toward Greeter Fiber.
+3. Cordis Context detects the missing service. Place the exact annotation "inject: demoClock 缺失" between the Context and Greeter lanes, followed by a yellow status capsule on the Greeter lane labeled "PENDING". Do not execute apply yet.
+4. Scenario sends a blue arrow toward DemoClockService labeled exactly "安装 DemoClockService".
+5. DemoClockService sends a blue arrow back to Cordis Context labeled exactly "provide: demoClock".
+6. Cordis Context sends a green activation arrow toward Greeter Fiber labeled exactly "依赖满足".
+7. On the Greeter Fiber lane, show a compact activation block labeled exactly "执行 apply". Within this activation block, show two small green managed-resource tags connected back to the Greeter Fiber: "注册 event listener" and "创建 heartbeat Effect".
+8. Only after apply succeeds, show a green status capsule on the Greeter lane labeled exactly "ACTIVE". The order must be dependency satisfied, execute apply and create managed resources, then ACTIVE.
+9. In the lower event-call band, Scenario sends a red-orange arrow to Cordis Context labeled exactly "emit: demo/greet".
+10. Cordis Context routes the event with a red-orange arrow to Greeter Fiber labeled exactly "event handler".
+11. Greeter Fiber sends a blue invocation arrow to DemoClockService labeled exactly "greet(who)".
+
+Visual semantics: Purple means plugin installation. Yellow means waiting/PENDING. Green means activation and Fiber-managed Effect resources. Red-orange means Event emission and routing. Cobalt blue means Service publication and method invocation. Graphite means runtime creation and lifelines. Put a tiny service-socket symbol beside "provide: demoClock" and a tiny tether/resource symbol beside "创建 heartbeat Effect"; do not add decorative icons elsewhere.
+
+Style/medium: Sophisticated colored-pencil infographic on paper. Visible pencil hatching, soft graphite lifelines, slight human line variation, clean alignment, restrained color, high legibility. Flat front-facing technical diagram, not isometric and not 3D.
+
+Text (verbatim): "Scenario", "Cordis Context", "Greeter Fiber", "DemoClockService", "依赖唤醒", "事件调用", "安装 GreeterPlugin", "创建 Fiber", "inject: demoClock 缺失", "PENDING", "安装 DemoClockService", "provide: demoClock", "依赖满足", "执行 apply", "注册 event listener", "创建 heartbeat Effect", "ACTIVE", "emit: demo/greet", "event handler", "greet(who)".
+
+Constraints: Render every label exactly once and legibly. Preserve the stated top-to-bottom order and the four actor lanes. Greeter must remain PENDING before demoClock is provided. Registration of listener and heartbeat Effect occurs during apply and before ACTIVE. Event routing occurs only after ACTIVE. No direct Scenario-to-Greeter event arrow; the event must pass through Cordis Context. No overall title, subtitle, logo, branding, watermark, LLM, AgentScope, AgentPresets, tools, skills, WebUI, extra actors, or extra sequence steps.
+
+Avoid: glossy digital UI, vector-perfect corporate slide styling, gradients, 3D, isometric perspective, dark background, childish cartoons, decorative blobs, excessive boxes, nested cards, tiny footnotes, fake code, extra text, duplicated labels, misspelled identifiers, wrong message direction, reordered steps, text overlap, crossed arrows.

@@ -1,0 +1,27 @@
+Use case: infographic-diagram
+Asset type: 4:3 landscape educational architecture infographic for a Chinese technical article
+
+Primary request: Create a polished colored-pencil technical infographic that explains how Cordis Context, Plugin, Fiber, Service, Event, and Effect work together in the Cordis runtime demo. There must be NO overall title, NO subtitle, and NO large headline anywhere. Start immediately with the diagram content.
+
+Scene/backdrop: Warm off-white drawing paper with subtle natural tooth and visible colored-pencil grain. A large hand-drawn graphite boundary labeled "Context" acts as the runtime workbench. The diagram should feel like a precise engineer's notebook: lively hand-drawn strokes, but orderly, accurate, spacious, and easy to scan.
+
+Composition/framing: Exact 4:3 landscape composition. Leave even outer margins. Use about 75 percent of the canvas for one main runtime workbench and about 20 percent for a compact lifecycle ribbon and concept legend along the bottom. Do not reserve blank space for a title.
+
+Main diagram:
+1. Outside the Context boundary at upper left, show two small pinned paper slips labeled "cordis.yml" and "Plugin Definition". An arrow labeled "ctx.plugin()" enters the Context boundary. This means code/configuration is installed into a runtime.
+2. Inside Context, show three well-separated runtime modules as colored-pencil component cards: "Scenario Fiber" on the left, "DemoClockService Fiber" in the center, and "Greeter Plugin Fiber" on the right. Make the word "Fiber" visibly part of each runtime card so Fiber reads as an installed runtime instance, not a source-code definition.
+3. Between DemoClockService Fiber and Greeter Plugin Fiber, draw a blue service socket labeled "demoClock". Draw an arrow from DemoClockService Fiber to the socket labeled "provide". Draw an arrow from Greeter Plugin Fiber to the socket labeled "inject". A second thin blue invocation arrow from Greeter Plugin Fiber toward DemoClockService Fiber is labeled "greet(who)". This must clearly communicate that Service is a named capability published into Context and consumed as a dependency.
+4. Across the upper part of Context, draw a red-orange event path from Scenario Fiber to Greeter Plugin Fiber labeled exactly "emit: demo/greet". It must be visually distinct from the blue service relationship. This communicates decoupled event triggering.
+5. Under Greeter Plugin Fiber, hang two small green resource tags from the Fiber with short graphite tethers. A small parent tag says "Effect" and the two child tags say "event listener" and "heartbeat timer". A curved graphite cleanup arrow from the Fiber and both tags ends at the exact label "dispose / cleanup". This communicates that Effects are runtime resources owned and cleaned by the Fiber.
+
+Lifecycle ribbon at the bottom: Draw one compact left-to-right sequence of four colored-pencil status stops with arrows between them. Use these exact labels and keep them readable: "PENDING" -> "ACTIVE" -> "UNLOADING" -> "PENDING" -> "ACTIVE". Add only these short annotations beneath the corresponding transitions: "Service 上线", "Service 下线", "清理 Effects", "Service 恢复". The ribbon should show that missing demoClock leaves Greeter pending, service availability activates it, service loss unloads and cleans effects, and service recovery activates it again.
+
+Concept legend at the bottom edge: Six small unframed swatches, never card-inside-card, with these exact bilingual labels: "Context 运行边界", "Plugin 代码定义", "Fiber 运行实例", "Service 命名能力", "Event 解耦触发", "Effect 托管资源". Use compact, readable hand-lettered text.
+
+Style/medium: Sophisticated colored-pencil infographic on paper. Graphite-gray structural outlines; muted cobalt blue for Service; vermilion and red-orange for Event; leaf green for Effect and ACTIVE; dusty violet for Plugin/configuration; ochre for lifecycle state changes. Visible pencil hatching and slight human line variation, but crisp information hierarchy. Flat, front-facing diagram, not isometric and not 3D.
+
+Text (verbatim): "cordis.yml", "Plugin Definition", "ctx.plugin()", "Context", "Scenario Fiber", "DemoClockService Fiber", "Greeter Plugin Fiber", "demoClock", "provide", "inject", "greet(who)", "emit: demo/greet", "Effect", "event listener", "heartbeat timer", "dispose / cleanup", "PENDING", "ACTIVE", "UNLOADING", "Service 上线", "Service 下线", "清理 Effects", "Service 恢复", "Context 运行边界", "Plugin 代码定义", "Fiber 运行实例", "Service 命名能力", "Event 解耦触发", "Effect 托管资源".
+
+Constraints: Render every label exactly once except status words that intentionally repeat in the lifecycle sequence. Preserve the precise arrow directions and color semantics. All Chinese and code identifiers must be legible. Keep strong whitespace and avoid crossing connectors. No overall title, no subtitle, no logo, no company branding, no LLM, no AgentScope, no AgentPresets, no tools, no skills, no WebUI, no watermark.
+
+Avoid: glossy digital UI, vector-perfect corporate slide styling, gradients, 3D rendering, isometric perspective, dark background, childish cartoon characters, decorative blobs, excessive boxes, nested cards, tiny footnotes, fake code, extra labels, duplicated components, misspelled identifiers, ambiguous arrows, text overlap, connectors crossing through labels.

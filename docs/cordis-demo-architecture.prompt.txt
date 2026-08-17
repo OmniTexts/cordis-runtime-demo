@@ -1,0 +1,17 @@
+Use case: infographic-diagram
+Asset type: project documentation system architecture diagram
+Primary request: Create a precise system architecture infographic for the Cordis Runtime Demo. Explain the pure Cordis lifecycle on the left and the DSH preset and scope composition on the right, joined through the same runtime.
+Scene/backdrop: clean warm-white documentation canvas with a subtle square grid, no decorative scene
+Style/medium: crisp vector-like technical infographic, flat shapes, orthogonal connector arrows, restrained line icons, highly readable modern sans-serif typography
+Composition/framing: 16:9 landscape. One large central boundary titled "CORDIS RUNTIME". Clear top-to-bottom flow, generous whitespace, no crossed arrows.
+Color palette: charcoal text and borders, white panels, teal for runtime, amber for lifecycle, cobalt blue for preset and scope, restrained red only for isolation boundaries; no gradients
+Subject and exact structure:
+1. At the top, show two entry nodes: "main.ts" flowing to the central runtime and "preset-smoke.ts" flowing to the DSH preset layer.
+2. Inside "CORDIS RUNTIME", show "Context" as the center, connected to "Loader Service" and "Include Plugin". Continue from "Include Plugin" to "cordis.yml" and then to a bounded group titled "cordis:group".
+3. Mark the group boundary with the exact label "isolate: demoClock". Inside it, show "Scenario Plugin", "Lifecycle Observer", "DemoClockService", and "Greeter Plugin". Draw an arrow from "DemoClockService" to "Greeter Plugin" labeled "provide / inject". Connect "Greeter Plugin" to "Typed Events" and "Effect + disposer". Connect "Lifecycle Observer" to "Fiber states". Show the small state sequence "PENDING -> ACTIVE -> UNLOADING".
+4. On the right, create a distinct section titled "DSH PRESET LAYER". Show "AgentPresets Service" reading "preset.yml | metadata" and "agent.cordis.yml | composition", then mounting "Standing Scope: demo" exactly once. Branch from the standing scope to "Agent Scope: alpha" and "Agent Scope: beta". Connect the preset composition back to "cordis:group".
+5. Outside the isolated group, place the exact note "Root Context: demoClock unavailable".
+6. At the bottom, add a compact four-item legend with exact text: "Plugin = code unit", "Service = named capability", "Fiber = mounted lifecycle instance", "Effect = owned cleanup".
+Text (verbatim): "Cordis Runtime Demo", "main.ts", "preset-smoke.ts", "CORDIS RUNTIME", "Context", "Loader Service", "Include Plugin", "cordis.yml", "cordis:group", "isolate: demoClock", "Scenario Plugin", "Lifecycle Observer", "DemoClockService", "Greeter Plugin", "provide / inject", "Typed Events", "Effect + disposer", "Fiber states", "PENDING -> ACTIVE -> UNLOADING", "DSH PRESET LAYER", "AgentPresets Service", "preset.yml | metadata", "agent.cordis.yml | composition", "Standing Scope: demo", "Agent Scope: alpha", "Agent Scope: beta", "Root Context: demoClock unavailable", "Plugin = code unit", "Service = named capability", "Fiber = mounted lifecycle instance", "Effect = owned cleanup"
+Constraints: render every listed label verbatim and at most once except cordis:group where a connector may point to the existing node; preserve exact capitalization and punctuation; strong contrast; all arrows must have an unambiguous direction; flat 2D diagram; polished spacing; no tiny text; no logos; no trademarks; no watermark
+Avoid: pseudo-code, terminal screenshots, human figures, 3D effects, gradients, decorative blobs, illegible text, invented modules, extra labels

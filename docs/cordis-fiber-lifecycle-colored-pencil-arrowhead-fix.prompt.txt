@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Input images: Image 1 is the corrected Cordis Fiber lifecycle colored-pencil infographic and is the edit target.
+
+Primary request: Make exactly one tiny correction. Add one clear graphite arrowhead at the endpoint where the connector labeled "未满足" enters the TOP EDGE of the FIRST yellow "PENDING" capsule on the left. The arrowhead must point downward into that PENDING capsule. The path therefore reads from the yellow diamond "检查 inject 依赖", leftward, then downward into PENDING. Keep the separate lower return connector labeled "等待依赖可用" pointing from PENDING back toward the dependency diamond.
+
+Constraints: Change only this single arrowhead. Preserve every existing pixel, label, node, connector, arrowhead, color, paper texture, spacing, and composition as closely as possible. Do not add an arrowhead near the yellow dependency diamond on the "未满足" connector. Keep all text unchanged. No title, subtitle, logo, or watermark.
+
+Avoid: moving or redrawing nodes, changing any text, changing the lower return arrow, adding extra arrows, changing colors, altering the ACTIVE cluster or cleanup area, or adding any new object besides the one required arrowhead.

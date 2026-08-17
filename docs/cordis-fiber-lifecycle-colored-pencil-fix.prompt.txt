@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Input images: Image 1 is the generated Cordis Fiber lifecycle colored-pencil infographic and is the edit target.
+
+Primary request: Correct only the arrow direction of the dependency branch labeled "未满足". The branch must visibly LEAVE the left side of the yellow diamond "检查 inject 依赖", point leftward and then downward, and terminate at the first yellow "PENDING" capsule. Keep the separate return path labeled "等待依赖可用" pointing FROM that PENDING capsule BACK TO the yellow dependency diamond. The two paths must have clearly opposite directions: unmet dependency goes to PENDING; dependency availability returns from PENDING to dependency checking.
+
+Constraints: Change only the arrowhead and minimal connector geometry needed for this correction. Preserve the exact 4:3-oriented composition, warm paper, colored-pencil texture, every box, status capsule, bracket, label, character, position, spacing, color, and all other arrows as closely as possible. Keep all text verbatim and do not add or remove text. Preserve no overall title, no subtitle, no logo, and no watermark.
+
+Avoid: redrawing the full diagram, changing any label, changing the ACTIVE capability cluster, changing cleanup branches, adding extra arrowheads, changing colors, moving nodes, adding a title, or introducing new objects.
